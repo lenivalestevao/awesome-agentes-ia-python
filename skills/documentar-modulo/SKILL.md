@@ -8,7 +8,7 @@ description: Escreve ou atualiza a documentação de um módulo ou projeto (READ
 ## Passos
 
 1. **Descubra o público.** Quem vai ler: quem usa a biblioteca, quem a mantém, ou quem está chegando? Escreva para um.
-2. **Leia e **execute** o código.** Rode os exemplos. Documentação com exemplo quebrado é pior que nenhuma.
+2. **Leia e execute o código.** Rode os exemplos. Documentação com exemplo quebrado é pior que nenhuma.
 3. **Estruture o README nesta ordem:**
    1. O que é, em uma frase.
    2. Para quem serve e para quem não serve.
