@@ -41,8 +41,8 @@ Quer ver o laço em sua forma mais pura? O [agente mínimo](exemplos/agente_mini
 
 | Pasta | Conteúdo |
 |---|---|
-| [guias/](guias/README.md) | **9 guias** em português: agentes, ferramentas, MCP, RAG, avaliação, segurança, custos, arquiteturas e Claude Code |
-| [skills/](skills/README.md) | **6 Agent Skills** originais para o Claude Code: revisão de PR, testes, depuração, documentação, planejamento e dependências |
+| [guias/](guias/README.md) | **18 guias** em português: agentes, ferramentas, MCP, RAG, avaliação, segurança, custos, arquiteturas e Claude Code |
+| [skills/](skills/README.md) | **14 Agent Skills** originais para o Claude Code: revisão de PR, testes, depuração, segurança, refatoração, migração, MCP, avaliação e mais |
 | [servidor_mcp/](servidor_mcp/servidor_catalogo.py) | **Servidor MCP** em Python puro que expõe o catálogo ao Claude Code e a outros clientes |
 | [miniagente/](miniagente/) | Mini-framework de agentes: ferramentas, provedores (simulado, Claude, Ollama) e rastreamento |
 | [exemplos/](exemplos/) | O [assistente do catálogo](exemplos/assistente.py) e o [agente mínimo](exemplos/agente_minimo.py) |
