@@ -1,6 +1,6 @@
 ---
 name: auditar-dependencias
-description: Audita as dependências de um projeto Python ou Node (versões antigas, vulneráveis, sem uso, licenças) e propomos atualizações seguras. Use quando o usuário pedir para atualizar, limpar ou checar a segurança das dependências.
+description: Audita as dependências de um projeto Python ou Node (versões antigas, vulneráveis, sem uso, licenças) e propõe atualizações seguras. Use quando o usuário pedir para atualizar, limpar ou checar a segurança das dependências.
 ---
 
 # Auditar dependências
