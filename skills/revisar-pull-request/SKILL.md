@@ -32,4 +32,4 @@ Para cada achado: o problema, por que importa e uma correção proposta.
 
 - Não reescreva o PR inteiro. Comente a mudança que existe.
 - Não invente problemas para parecer rigoroso. Se está bom, diga que está bom.
-- Separe fato de opinião: “isto lança exceção se a lista for vazia” é fato; ‚eu preferiria outro nome” é sugestão.
+- Separe fato de opinião: “isto lança exceção se a lista for vazia” é fato; “eu preferiria outro nome” é sugestão.
