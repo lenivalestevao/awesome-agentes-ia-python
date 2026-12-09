@@ -37,7 +37,7 @@ O Claude Code pede aprovação para ações sensíveis. Libere de forma específ
 
 Uma **skill** é uma pasta com um arquivo `SKILL.md` (e, se quiser, scripts e modelos) que descreve **como fazer um tipo de tarefa**. O agente lê a descrição e carrega a skill quando ela se aplica.
 
-Neste repositório há seis skills originais prontas para copiar: veja [skills/](../skills/README.md).
+Neste repositório há catorze skills originais prontas para copiar: veja [skills/](../skills/README.md).
 
 Boa descrição de skill:
 
