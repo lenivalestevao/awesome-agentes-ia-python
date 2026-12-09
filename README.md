@@ -19,10 +19,23 @@ Guia curado, **só com links**, para construir agentes de IA com Python, Claude 
 ```bash
 git clone https://github.com/lenivalestevao/awesome-agentes-ia-python
 cd awesome-agentes-ia-python
-python exemplos/agente_minimo.py "quanto é 12 * (3 + 4)?"
+python exemplos/assistente.py "quais projetos de MCP existem? e quanto é 12 * (3 + 4)?"
 ```
 
-O [agente mínimo](exemplos/agente_minimo.py) tem menos de 120 linhas, usa só a biblioteca padrão e mostra o laço que todo agente repete: o modelo decide, uma ferramenta executa, o resultado volta. O "modelo" é um simulador, e você troca por Claude, OpenAI ou Ollama quando quiser.
+O **assistente do catálogo** usa o [miniagente](miniagente/), um mini-framework em Python puro (só biblioteca padrão):
+
+- **Ferramentas por decorador**: `@ferramentas.registrar` gera o esquema JSON a partir das anotações de tipo.
+- **Três provedores** com a mesma interface: `simulado` (offline, planeja várias ferramentas em sequência), `claude` (API da Anthropic) e `ollama` (modelo local).
+- **Rastreamento** de cada passo, com tempo, e **modo conversa** com histórico.
+- **Seguro por padrão**: calculadora sem `eval`, leitura de arquivos presa à pasta do projeto, erros de ferramenta não derrubam o agente.
+
+```bash
+python exemplos/assistente.py                     # modo conversa
+python exemplos/assistente.py --provedor claude   # precisa de ANTHROPIC_API_KEY
+python exemplos/assistente.py --provedor ollama   # precisa do Ollama rodando
+```
+
+Quer ver o laço em sua forma mais pura? O [agente mínimo](exemplos/agente_minimo.py) tem menos de 120 linhas.
 
 ## Catálogo
 
