@@ -37,6 +37,23 @@ python exemplos/assistente.py --provedor ollama   # precisa do Ollama rodando
 
 Quer ver o laço em sua forma mais pura? O [agente mínimo](exemplos/agente_minimo.py) tem menos de 120 linhas.
 
+## O que você encontra aqui
+
+| Pasta | Conteúdo |
+|---|---|
+| [guias/](guias/README.md) | **9 guias** em português: agentes, ferramentas, MCP, RAG, avaliação, segurança, custos, arquiteturas e Claude Code |
+| [skills/](skills/README.md) | **6 Agent Skills** originais para o Claude Code: revisão de PR, testes, depuração, documentação, planejamento e dependências |
+| [servidor_mcp/](servidor_mcp/servidor_catalogo.py) | **Servidor MCP** em Python puro que expõe o catálogo ao Claude Code e a outros clientes |
+| [miniagente/](miniagente/) | Mini-framework de agentes: ferramentas, provedores (simulado, Claude, Ollama) e rastreamento |
+| [exemplos/](exemplos/) | O [assistente do catálogo](exemplos/assistente.py) e o [agente mínimo](exemplos/agente_minimo.py) |
+| [tests/](tests/) | 24 testes, rodados no GitHub Actions |
+
+Para usar o servidor MCP no Claude Code:
+
+```bash
+claude mcp add catalogo-agentes -- python servidor_mcp/servidor_catalogo.py
+```
+
 ## Catálogo
 
 <!-- CATALOGO:INICIO -->
