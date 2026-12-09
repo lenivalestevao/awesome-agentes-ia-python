@@ -1,0 +1,102 @@
+{
+  "categorias": [
+    {
+      "id": "claude",
+      "titulo": "Claude Code e Skills",
+      "intro": "Ferramentas e coleções para trabalhar com o Claude Code e com Agent Skills.",
+      "itens": [
+        {"repo": "anthropics/claude-code", "descricao": "Agente de programação da Anthropic que roda no terminal e entende o seu código."},
+        {"repo": "anthropics/skills", "descricao": "Repositório público de Agent Skills, com exemplos e a especificação."},
+        {"repo": "anthropics/claude-agent-sdk-python", "descricao": "SDK oficial em Python para construir agentes sobre o Claude Code."},
+        {"repo": "anthropics/claude-cookbooks", "descricao": "Cadernos com receitas de uso do Claude: ferramentas, RAG, agentes."},
+        {"repo": "hesreallyhim/awesome-claude-code", "descricao": "Lista curada de comandos, skills, hooks e fluxos para o Claude Code."},
+        {"repo": "lenivalestevao/diadois", "descricao": "Plugin do Claude Code com agentes e skills para o dia a dia de desenvolvimento (nosso)."},
+        {"repo": "lenivalestevao/diazero", "descricao": "Plugin do Claude Code para começar projetos do zero (nosso)."}
+      ]
+    },
+    {
+      "id": "frameworks",
+      "titulo": "Frameworks de agentes em Python",
+      "intro": "Bibliotecas para montar agentes, fluxos e times de agentes.",
+      "itens": [
+        {"repo": "langchain-ai/langgraph", "descricao": "Agentes como grafos com estado, com pausas e retomada."},
+        {"repo": "langchain-ai/langchain", "descricao": "Plataforma e biblioteca para criar aplicações e agentes com modelos de linguagem."},
+        {"repo": "crewAIInc/crewAI", "descricao": "Times de agentes com papéis definidos que colaboram em tarefas."},
+        {"repo": "openai/openai-agents-python", "descricao": "Framework enxuto da OpenAI para fluxos com vários agentes."},
+        {"repo": "huggingface/smolagents", "descricao": "Biblioteca mínima em que o agente pensa escrevendo código."},
+        {"repo": "pydantic/pydantic-ai", "descricao": "Agentes tipados, com validação de saída feita pelo Pydantic."},
+        {"repo": "google/adk-python", "descricao": "Kit de desenvolvimento de agentes do Google, com avaliação e implantação."},
+        {"repo": "agno-agi/agno", "descricao": "Plataforma para criar e rodar agentes com memória e ferramentas."},
+        {"repo": "microsoft/semantic-kernel", "descricao": "SDK da Microsoft para integrar modelos de linguagem em aplicações."},
+        {"repo": "ag2ai/ag2", "descricao": "Continuação da comunidade do AutoGen, para sistemas multiagente."},
+        {"repo": "microsoft/autogen", "descricao": "Framework multiagente da Microsoft (repositório arquivado, útil para estudo).", "arquivado": true},
+        {"repo": "FoundationAgents/MetaGPT", "descricao": "Simula uma equipe de software em que cada agente tem uma função."}
+      ]
+    },
+    {
+      "id": "mcp",
+      "titulo": "MCP (Model Context Protocol)",
+      "intro": "Protocolo aberto para ligar modelos a ferramentas e dados.",
+      "itens": [
+        {"repo": "modelcontextprotocol/python-sdk", "descricao": "SDK oficial em Python para criar servidores e clientes MCP."},
+        {"repo": "modelcontextprotocol/servers", "descricao": "Servidores MCP de referência mantidos pelo projeto."},
+        {"repo": "PrefectHQ/fastmcp", "descricao": "Jeito rápido e pythônico de criar servidores e clientes MCP."},
+        {"repo": "punkpeye/awesome-mcp-servers", "descricao": "Grande lista de servidores MCP organizada por tema."}
+      ]
+    },
+    {
+      "id": "dados",
+      "titulo": "Dados, RAG e memória",
+      "intro": "Como dar contexto e memória aos agentes.",
+      "itens": [
+        {"repo": "run-llama/llama_index", "descricao": "Processamento de documentos e RAG para aplicações com modelos de linguagem."},
+        {"repo": "deepset-ai/haystack", "descricao": "Orquestração de pipelines de busca e RAG prontos para produção."},
+        {"repo": "mem0ai/mem0", "descricao": "Camada de memória persistente para agentes."},
+        {"repo": "stanfordnlp/dspy", "descricao": "Programar modelos em vez de escrever prompts à mão."},
+        {"repo": "567-labs/instructor", "descricao": "Saídas estruturadas e validadas a partir de modelos de linguagem."}
+      ]
+    },
+    {
+      "id": "modelos",
+      "titulo": "Modelos locais e inferência",
+      "intro": "Rodar modelos na sua máquina ou no seu servidor.",
+      "itens": [
+        {"repo": "ollama/ollama", "descricao": "Roda modelos abertos localmente com um comando."},
+        {"repo": "vllm-project/vllm", "descricao": "Motor de inferência rápido e econômico em memória."},
+        {"repo": "unslothai/unsloth", "descricao": "Interface local para rodar e treinar modelos."},
+        {"repo": "BerriAI/litellm", "descricao": "Um único formato de chamada para mais de cem provedores de modelos."}
+      ]
+    },
+    {
+      "id": "observabilidade",
+      "titulo": "Observabilidade, navegador e pesquisa",
+      "intro": "Acompanhar o que os agentes fazem e deixá-los agir na web.",
+      "itens": [
+        {"repo": "langfuse/langfuse", "descricao": "Observabilidade, avaliações e gestão de prompts para agentes."},
+        {"repo": "browser-use/browser-use", "descricao": "Deixa agentes usarem o navegador como uma pessoa."},
+        {"repo": "assafelovic/gpt-researcher", "descricao": "Agente que pesquisa um tema e escreve um relatório."}
+      ]
+    },
+    {
+      "id": "aprender",
+      "titulo": "Aprender (cursos e exemplos)",
+      "intro": "Material gratuito para sair do zero.",
+      "itens": [
+        {"repo": "microsoft/ai-agents-for-beginners", "descricao": "18 lições para começar a construir agentes de IA."},
+        {"repo": "microsoft/generative-ai-for-beginners", "descricao": "21 lições de introdução à IA generativa."},
+        {"repo": "huggingface/agents-course", "descricao": "Curso gratuito da Hugging Face sobre agentes."},
+        {"repo": "openai/openai-cookbook", "descricao": "Exemplos e guias de uso da API da OpenAI."},
+        {"repo": "Shubhamsaboo/awesome-llm-apps", "descricao": "Mais de cem aplicativos de exemplo com agentes e RAG."}
+      ]
+    },
+    {
+      "id": "listas",
+      "titulo": "Outras listas",
+      "intro": "Para continuar explorando.",
+      "itens": [
+        {"repo": "e2b-dev/awesome-ai-agents", "descricao": "Lista de agentes autônomos de IA."},
+        {"repo": "Significant-Gravitas/AutoGPT", "descricao": "Um dos primeiros agentes autônomos, hoje uma plataforma completa."}
+      ]
+    }
+  ]
+}
