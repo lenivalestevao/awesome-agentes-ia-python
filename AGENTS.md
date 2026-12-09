@@ -18,5 +18,9 @@ python scripts/gerar_readme.py --check
 python -m unittest discover -s tests
 ```
 
+## Código
+- `miniagente/` é o mini-framework (núcleo, provedores, ferramentas padrão); `exemplos/` tem os usos.
+- Provedores de rede ficam testados com `_post` simulado: nunca chame a rede nos testes.
+
 ## Ferramentas usam só a biblioteca padrão
 Não adicione dependências sem necessidade.
