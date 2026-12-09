@@ -1,6 +1,6 @@
 # Skills para o Claude Code
 
-Seis **Agent Skills** originais, prontas para copiar. Uma skill é uma pasta com um `SKILL.md` que ensina o agente a fazer um tipo de tarefa do jeito certo.
+Catorze **Agent Skills** originais, prontas para copiar. Uma skill é uma pasta com um `SKILL.md` que ensina o agente a fazer um tipo de tarefa do jeito certo.
 
 | Skill | Use quando... |
 |---|---|
@@ -10,6 +10,14 @@ Seis **Agent Skills** originais, prontas para copiar. Uma skill é uma pasta com
 | [documentar-modulo](documentar-modulo/SKILL.md) | quiser README e docstrings que funcionam |
 | [planejar-tarefa](planejar-tarefa/SKILL.md) | a tarefa for grande, vaga ou mexer em vários arquivos |
 | [auditar-dependencias](auditar-dependencias/SKILL.md) | quiser atualizar ou checar a segurança das dependências |
+| [refatorar-codigo](refatorar-codigo/SKILL.md) | quiser limpar código sem mudar o comportamento |
+| [revisar-seguranca](revisar-seguranca/SKILL.md) | precisar de uma auditoria de segurança do código |
+| [escrever-commit-e-pr](escrever-commit-e-pr/SKILL.md) | quiser mensagens de commit e descrições de PR claras |
+| [migrar-versao](migrar-versao/SKILL.md) | for atualizar uma biblioteca, framework ou linguagem |
+| [otimizar-desempenho](otimizar-desempenho/SKILL.md) | algo estiver lento ou usando muita memória |
+| [criar-servidor-mcp](criar-servidor-mcp/SKILL.md) | quiser expor uma API ou banco por MCP |
+| [projetar-ferramenta-de-agente](projetar-ferramenta-de-agente/SKILL.md) | for criar ferramentas para um agente de IA |
+| [avaliar-agente](avaliar-agente/SKILL.md) | quiser medir a qualidade de um agente ou prompt |
 
 ## Como usar
 
